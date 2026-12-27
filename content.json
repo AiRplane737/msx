@@ -1,0 +1,13 @@
+{
+  "name": "Lampa HomeNetwork",
+  "version": "1.0.0",
+  "type": "list",
+  "headline": "Lampa HomeNetwork",
+  "action": "link:http://192.168.3.224:8097/lampa-main/index.html",
+  "items": [
+    {
+      "title": "Lampa HomeNetwork",
+      "action": "link:http://192.168.3.224:8097/lampa-main/index.html"
+    }
+  ]
+}

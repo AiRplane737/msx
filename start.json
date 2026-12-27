@@ -1,0 +1,12 @@
+{
+  "name": "Lampa HomeNetwork",
+  "version": "1.0.0",
+  "parameter": "content:https://raw.githubusercontent.com/AiRplane737/msx/refs/heads/main/content.json",
+  "launcher": {
+    "name": "Lampa HomeNetwork",
+    "parameter": "link:http://192.168.3.224:8097/lampa-main/index.html",
+    "icon": "none",
+    "image": "https://raw.githubusercontent.com/AiRplane737/msx/refs/heads/main/lampa-homenetwork.png",
+    "color": "#1d1f20"
+  }
+}
